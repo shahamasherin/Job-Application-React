@@ -1,0 +1,87 @@
+/* Page container */
+.job-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 10px;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Main title */
+.title {
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Job card */
+.job-card {
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Job title */
+.job-title {
+    color: #1d4ed8;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* Text field spacing */
+.job-card p {
+    margin: 6px 0;
+    font-size: 15px;
+    color: #374151;
+}
+
+/* Apply button */
+.apply-btn {
+    background: #2563eb;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.apply-btn a {
+    color: white;
+    text-decoration: none;
+}
+
+.apply-btn:hover {
+    background: #1e40af;
+}
+
+.job-card {
+  border-radius: 12px;
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.job-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.job-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1d4ed8;
+  margin-bottom: 10px;
+}

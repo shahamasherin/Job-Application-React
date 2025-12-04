@@ -1,0 +1,125 @@
+/* ======== View Company Page ======== */
+.view-company-container {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff;
+  color: #222;
+  padding: 40px;
+  min-height: 100vh;
+}
+
+/* Heading */
+.view-company-container h3 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #111;
+}
+
+/* ===== Table ===== */
+.company-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.company-table th,
+.company-table td {
+  text-align: center;
+  padding: 14px 16px;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 15px;
+}
+
+.company-table th {
+  background-color: #222;
+  color: #fff;
+  font-weight: 500;
+}
+
+.company-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.company-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* ===== Image ===== */
+.company-photo {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  padding: 8px 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+.btn.accept {
+  background-color: #2e7d32; /* Green */
+}
+
+.btn.accept:hover {
+  background-color: #1b5e20;
+}
+
+.btn.reject {
+  background-color: #c62828; /* Red */
+  margin-left: 8px;
+}
+
+.btn.reject:hover {
+  background-color: #8e0000;
+}
+
+/* ===== Status Labels ===== */
+.status {
+  display: inline-block;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  text-transform: capitalize;
+}
+
+.status.approved {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #2e7d32;
+}
+
+.status.rejected {
+  background-color: #ffebee;
+  color: #c62828;
+  border: 1px solid #c62828;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .view-company-container {
+    padding: 20px;
+  }
+
+  .company-table th,
+  .company-table td {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .company-photo {
+    width: 60px;
+    height: 60px;
+  }
+}

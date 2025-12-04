@@ -1,0 +1,94 @@
+/* ========== Admin Home Page ========== */
+.admin-home {
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+  min-height: 100vh;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* ========== Navigation Bar ========== */
+nav {
+  background: rgba(0, 0, 0, 0.864);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  padding: 14px 0;
+  list-style: none;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Links */
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.25s ease-in-out;
+}
+
+nav a:hover {
+  background: #fff;
+  color: black;
+}
+
+/* Logout Button */
+nav button {
+  border: none;
+  cursor: pointer;
+  background: #fff;
+  color: rgba(91, 91, 181, 0.652);
+  padding: 8px 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: 0.25s ease-in-out;
+}
+
+nav button:hover {
+  background: #dce6ff;
+  transform: translateY(-1px);
+}
+
+/* ========== Page Content ========== */
+.admin-home h3 {
+  text-align: center;
+  font-weight: 700;
+  margin-top: 65px;
+  font-size: 28px;
+  color: rgba(0, 0, 0, 0.916);
+  letter-spacing: 0.5px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 650px) {
+  nav {
+    flex-direction: column;
+    gap: 18px;
+    padding: 16px 0;
+  }
+
+  nav a,
+  nav button {
+    width: 80%;
+    text-align: center;
+    font-size: 14px;
+    padding: 10px 0;
+  }
+
+  .admin-home h3 {
+    font-size: 22px;
+    margin-top: 45px;
+  }
+}
+
+@media (max-width: 380px) {
+  nav a,
+  nav button {
+    width: 90%;
+  }
+}

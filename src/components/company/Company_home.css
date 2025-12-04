@@ -1,0 +1,66 @@
+.company-home-container {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e3f2fd, #f1f8e9);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+  overflow: hidden;
+}
+
+/* Content section */
+.company-home-content {
+  text-align: center;
+  padding-top: 120px;
+  transition: all 0.4s ease;
+}
+
+.company-home-content h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #111;
+}
+
+.company-home-content p {
+  font-size: 16px;
+  color: #444;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* 🟢 Slide-in Profile Panel (now under nav) */
+.profile-panel {
+  position: fixed;
+  top: 50px; /* 🟢 Adjust to your nav height */
+  right: -450px; 
+  width: 350px; /* adjust as needed */
+  height: calc(100% - 70px); /* 🟢 Leaves space for nav */
+  background-color: #fff;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.15);
+  transition: right 0.4s ease;
+  overflow-y: auto;
+  z-index: 100;
+  padding: 25px;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+.profile-panel.open {
+  right: 0;
+}
+
+/* 🟢 Removed overlay and blur parts */
+
+/* Profile icon button */
+.profile-icon-btn {
+  background: none;
+  border: none;
+  color: #222;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.profile-icon-btn:hover {
+  color: #000;
+  transform: scale(1.1);
+}

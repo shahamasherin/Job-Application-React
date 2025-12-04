@@ -1,0 +1,70 @@
+/* Container */
+.change-password-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: #121212; */
+  font-family: "Segoe UI", sans-serif;
+  color: #ffffff;
+}
+
+/* Form box */
+.change-password-form {
+  background: rgba(40, 34, 34, 0.637);
+  backdrop-filter: blur(6px);
+  padding: 40px 30px;
+  width: 360px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+/* Heading */
+.form-heading {
+  margin-bottom: 25px;
+  font-size: 22px;
+  font-weight: 600;
+  color: rgb(4, 10, 4); 
+}
+
+/* Inputs */
+.form-input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+/* Button */
+.form-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0.784);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.form-button:hover {
+  background: rgba(0, 0, 0, 0.205);
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .change-password-form {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}

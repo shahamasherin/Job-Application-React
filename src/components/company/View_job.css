@@ -1,0 +1,138 @@
+/* ===================== View Job Page ===================== */
+:root {
+    --primary: #13417d;  /* Main blue theme */
+    --primary-light: #6ba0e4;
+    --dark: #1c1c1c;
+    --gray: #5f5f5f;
+    --border: #dce3ec;
+    --bg: #f5f8fc;
+}
+
+/* Main Container */
+.job-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--dark);
+    background: var(--bg);
+    border-radius: 8px;
+}
+
+/* Heading */
+.job-heading {
+    text-align: center;
+    font-weight: 700;
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: var(--primary);
+    letter-spacing: 0.7px;
+}
+
+/* Search Input */
+.job-container input[type="text"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 25px;
+    border: 1px solid var(--primary-light);
+    border-radius: 8px;
+    font-size: 15px;
+    color: var(--dark);
+    outline: none;
+    transition: 0.2s;
+}
+
+.job-container input[type="text"]:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 5px rgba(19, 65, 125, 0.3);
+}
+
+/* Job Card */
+.job-card {
+    border: 1px solid var(--border);
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 22px 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(19, 65, 125, 0.08);
+    transition: 0.3s ease;
+}
+
+.job-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 18px rgba(19, 65, 125, 0.18);
+}
+
+/* Job Title */
+.job-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: var(--primary);
+}
+
+/* Details */
+.job-card p {
+    margin: 5px 0;
+    font-size: 15px;
+    color: var(--gray);
+}
+
+.job-card strong {
+    color: var(--dark);
+}
+
+/* Buttons */
+.job-card button {
+    padding: 8px 16px;
+    margin-right: 10px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+/* Edit */
+.job-card button a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.job-card button:first-of-type {
+    background: var(--primary);
+}
+
+.job-card button:first-of-type:hover {
+    background: var(--primary-light);
+}
+
+/* Delete */
+.job-card button:last-of-type {
+    background: #dd362e;
+    color: #fff;
+}
+
+.job-card button:last-of-type:hover {
+    background: #b62821;
+}
+
+/* No jobs */
+.no-jobs {
+    text-align: center;
+    color: var(--gray);
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .job-card {
+        padding: 15px 18px;
+    }
+    .job-title {
+        font-size: 19px;
+    }
+}

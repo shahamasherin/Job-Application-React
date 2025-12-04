@@ -1,0 +1,175 @@
+/* ========== Container ========== */
+.request-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  color: #222;
+}
+
+/* Heading */
+.request-heading {
+  text-align: center;
+  font-weight: 700;
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #222;
+  letter-spacing: 0.5px;
+}
+
+/* ========== Search Box ========== */
+.request-container input[type="text"] {
+  width: 40%;
+  padding: 10px 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  display: block;
+  margin: 0 auto 25px auto;
+  transition: 0.3s ease;
+}
+
+.request-container input[type="text"]:focus {
+  border-color: #222;
+}
+
+/* ========== Table Card ========== */
+.table-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  border: 1px solid #dddddd;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.table-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* ========== Table ========== */
+.request-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.request-table th {
+  background: #f2f2f2;
+  padding: 12px;
+  font-weight: 600;
+  border-bottom: 2px solid #e0e0e0;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.7px;
+}
+
+.request-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.request-table tbody tr:hover {
+  background: rgba(128, 128, 128, 0.355);
+  transition: 0.2s;
+}
+
+/* Resume link */
+.resume-link {
+  color: #0077ff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.resume-link:hover {
+  text-decoration: underline;
+}
+
+/* No data row */
+.no-requests {
+  text-align: center;
+  padding: 20px;
+  color: #555;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* ========== Status Labels ========== */
+.status {
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  display: inline-block;
+}
+
+.status.approved {
+  background: #d6f8d6;
+  color: #0a6e0a;
+  border: 1px solid #75d475;
+}
+
+.status.rejected {
+  background: #ffd8d8;
+  color: #c00000;
+  border: 1px solid #ff8b8b;
+}
+
+/* ========== Action Buttons ========== */
+
+/* Common Button Base */
+.request-table button {
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 7px 14px;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s ease-in-out;
+}
+
+/* Accept Button */
+.request-table button:nth-child(1) {
+  background: #222;
+  color: white;
+  margin-right: 6px;
+}
+
+.request-table button:nth-child(1):hover {
+  background: #000;
+  transform: scale(1.05);
+}
+
+/* Reject Button */
+.request-table button:nth-child(2) {
+  background: none;
+  color: #222;
+  border: 1px solid #222;
+}
+
+.request-table button:nth-child(2):hover {
+  background: #222;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* ========== Mobile ========== */
+@media (max-width: 768px) {
+  .request-container input[type="text"] {
+    width: 90%;
+  }
+
+  .request-table th,
+  .request-table td {
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .request-table button {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
